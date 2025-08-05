@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #141414; 
+  color: #ffffff; 
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#root {
+  width: 100%;
+  max-width: 900px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Common container to center page content */
+.center-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  width: 100%;
+  padding: 20px;
+  background-color: #bbb7b76c;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(139, 128, 128, 0.3);
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  background-color: #57606f;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 10px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #747d8c;
+}
+
+/* Inputs */
+input, select {
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Headings */
+h1, h2, h3 {
+  margin-bottom: 20px;
+}
+
+/* User card or details box */
+.user-box {
+  background-color: #404b5a;
+  padding: 20px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 600px;
+  margin: 10px 0;
+  text-align: center;
+}
